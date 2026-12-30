@@ -1,0 +1,10 @@
+# Local/temp files
+*.tmp
+*.log
+*.zst
+Thumbs.db
+.DS_Store
+
+# Optional: keep dist/ tracked so teammates can grab the ready-made .pack straight from GitHub.
+# Uncomment the line below if you prefer GitHub Releases only.
+# dist/
