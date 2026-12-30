@@ -45,14 +45,16 @@ A single override `.pack` mod for **Total War: Warhammer III** that fixes verifi
 
 ## Installation & Load Order
 
-1. Copy `dist/zzz_lzd_mp_sync_patch.pack` into your Warhammer 3 `data\` folder (e.g. `E:\SteamLibrary\steamapps\common\Total War WARHAMMER III\data\`).
+> **CRITICAL (TW:WH3 Load Order Rule):** In Total War: Warhammer III, mods listed **at the TOP (first)** override mods listed **below (last)**. Because this filename starts with `zzz_`, you **must drag it ABOVE** all three target mods in the launcher!
+
+1. Copy `dist/zzz_lzd_mp_sync_patch.pack` into your Warhammer 3 `data\` folder (e.g. `E:\SteamLibrary\steamapps\common\Total War WARHAMMER III\data\`), or subscribe via Steam Workshop.
 2. Enable it in the launcher **for every player**.
-3. Ensure the load order places **`zzz_lzd_mp_sync_patch.pack` after (below)** all three mods:
-   1. `MIXER - Mixu's Unlocker` (`!b_mixer.pack`)
-   2. `Lustria Rises - Lizardmen Overhaul` (`!obsidian_lustria_rises.pack`)
-   3. `Eternal Dynasties - Medallion of Chaqua` (`eternal_dynasties.pack`)
-   4. `Lost Calm: Jurassic Normal` (`!!!lost_calm_jurassic_normal.pack`)
-   5. **`zzz_lzd_mp_sync_patch.pack`** *(this patch)*
+3. Ensure the load order places **`zzz_lzd_mp_sync_patch.pack` ABOVE (before)** all three mods:
+   1. **`zzz_lzd_mp_sync_patch.pack`** *(this patch — MUST be higher/above the 3 mods below!)*
+   2. `MIXER - Mixu's Unlocker` (`!b_mixer.pack`)
+   3. `Lustria Rises - Lizardmen Overhaul` (`!obsidian_lustria_rises.pack`)
+   4. `Eternal Dynasties - Medallion of Chaqua` (`eternal_dynasties.pack`)
+   5. `Lost Calm: Jurassic Normal` (`!!!lost_calm_jurassic_normal.pack`)
 4. Start a **new campaign** to test (existing desynced saves may already carry divergent state).
 
 ## Rebuilding the `.pack`
