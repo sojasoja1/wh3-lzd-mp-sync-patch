@@ -21,6 +21,9 @@ A single override `.pack` mod for **Total War: Warhammer III** that fixes verifi
   - Replaced unsynced `math.random(#fallback_options)` with synced `cm:random_number(...)`.
   - Replaced non-deterministic `pairs(skill_to_artset)` iteration with sorted key iteration.
   - Removed wall-clock `cm:callback(..., 0.3)` around `cm:add_character_model_override`.
+- **`src/script/campaign/mod/obsidian_recruitment_rework.lua`**
+  - Fixed `get_province_key(region)` calling nonexistent `province:name()` (switched to `region:province_name()` with `:key()` fallback), eliminating ~25+ MB per 10 min of `RLH_global_error_log.txt` spam and reducing `Update starvation` hitches.
+  - Replaced the `cm:get_local_faction(true)` gate around `update_province_pool(region)` with a deterministic loop over all human Lizardmen factions so every client updates pools identically.
 
 ### Eternal Dynasties — Medallion of Chaqua (`eternal_dynasties.pack`)
 - **`src/script/campaign/mod/eternal_dynasties.lua`**
